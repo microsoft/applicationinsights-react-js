@@ -1,5 +1,11 @@
 # Releases
 
+## Unreleased Changes
+
+### Changes
+
+- Applied the repository CodeQL configuration to code scanning and restricted GitHub workflow token permissions to read-only.
+
 ## 19.4.3 (November 5th, 2026)
 
 ### Changes
