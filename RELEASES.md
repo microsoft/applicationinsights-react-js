@@ -1,18 +1,17 @@
 # Releases
 
-## Unreleased Changes
+## 19.4.3 (December 16th, 2026)
 
 ### Changes
 
-- Applied the repository CodeQL configuration to code scanning and restricted GitHub workflow token permissions to read-only.
-
-## 19.4.3 (November 5th, 2026)
-
-### Changes
-
-- Updated dependency resolution for approved/private package feeds and pinned browser tooling dependencies to feed-available versions.
-
-- Updated Node.js tooling and CI for the October 2026 Node.js security releases.
+- Added `excludePageViewOnReplace` to `@microsoft/applicationinsights-react-js` to optionally skip the plugin's history-based page views for `history` v4/v5 `REPLACE` actions. It defaults to `false`; initial page views and `PUSH`/`POP` navigation remain tracked. This does not affect the SDK's separate `enableAutoRouteTracking` option.
+- Updated `@microsoft/applicationinsights-core-js` and `@microsoft/applicationinsights-properties-js` to `3.4.7`, and the `@microsoft/applicationinsights-core-js` peer dependency to `^3.4.7`.
+- Fixed the `react-router` v6 setup example syntax in the documentation.
+- Updated transitive dependencies: `brace-expansion` to `1.1.22`, `cross-spawn` to `7.1.2`, `fast-uri` to `3.1.9`, `handlebars` to `4.7.10`, `ip-address` to `10.7.4`, `markdown-it` to `14.3.3`, and `morgan` to `1.12.1`.
+- Updated dependency resolution for approved/private package feeds and pinned `browserslist` to `4.28.8` and `electron-to-chromium` to `1.5.420` for feed compatibility.
+- Updated Node.js tooling and CI for the October 2026 Node.js security releases. Repository tooling now requires Node.js `22.23.4+`, `24.22.1+`, or `26.12.1+` within those major versions; browser SDK consumer requirements are unchanged.
+- Updated `actions/setup-node` to `v7.1.0` and `github/codeql-action` to `v4.39.3`.
+- Applied the repository CodeQL configuration to code scanning and restricted CI workflow token permissions to read-only.
 
 ## 19.4.2 (September 9th, 2026)
 
