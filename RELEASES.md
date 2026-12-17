@@ -1,6 +1,6 @@
 # Releases
 
-## 19.4.3 (December 16th, 2026)
+## 19.4.3 (January 4th, 2027)
 
 ### Changes
 
